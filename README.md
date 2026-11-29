@@ -1,7 +1,13 @@
 
 <div align="center">
 
-# MANNAT
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0B1F33,100:00E5FF&height=230&section=header&text=MANNAT&fontSize=75&fontColor=EAFBFF&animation=fadeIn&fontAlignY=35&desc=SOFTWARE%20DEVELOPER%20%7C%20BACKEND%20%7C%20DEVOPS&descSize=15&descAlignY=55&descColor=9CA3AF" />
+
+</div>
+
+<div align="center">
+
+
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=Software+Developer;Full+Stack+Developer;Backend+%26+DevOps+Enthusiast;Building.+Learning.+Engineering." />
 
