@@ -1,9 +1,14 @@
 
 <!-- ================= HEADER ================= -->
+<div align="center">
+  <img src="assets/profile-bg.gif" width="100%" />
+  <h1>MANNAT</h1>
+  <p>Full Stack Developer | Software Developer</p>
+</div>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:087E8B,100:00E5FF&height=200&section=header&text=MANNAT&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Software%20Developer&descAlignY=55&descSize=17" width="100%" />
+
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=BTech+CSE+Student;Full+Stack+Developer;Backend+Development+Enthusiast;Exploring+Cloud+%26+DevOps;Building+Practical+Software+Solutions" />
 
