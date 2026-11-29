@@ -46,25 +46,72 @@ Computer Science undergraduate passionate about software development, backend en
 
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,docker,jenkins" />
 
-## `03 / FEATURED PROJECTS`
 
-### 01 — Payment Manager
+<h2 align="left">03 / SELECTED WORKS</h2>
 
-Payroll management system with employee/admin dashboards, PF, ESI, TDS, bulk payments and PDF payslips.
+<p><code>ENGINEERING PORTFOLIO</code> <code>BUILDING IN PUBLIC</code></p>
 
-[EXPLORE PROJECT →](https://github.com/mannat-2107/payment_manager)
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-### 02 — Network Scanner
+<h3>01 / PAYMENT MANAGER</h3>
 
-Python-based network scanner with TCP probing, service detection, latency monitoring and CSV/JSON exports.
+<p>Payroll management application with employee and admin dashboards, statutory deductions, bulk payments and automated PDF payslips.</p>
 
-[EXPLORE PROJECT →](https://github.com/mannat-2107/PETV83L-Network-Scanner-)
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 
-### 03 — Societal Problem-Solving Platform
+<br/><br/>
+<a href="https://github.com/mannat-2107/payment_manager">EXPLORE REPOSITORY ↗</a>
 
-A collaborative platform concept for addressing societal challenges through technology.
+</td>
+<td width="50%" valign="top">
 
-[EXPLORE PROJECT →](https://github.com/mannat-2107/societal-problem-solving-platform)
+<h3>02 / NETWORK SCANNER</h3>
+
+<p>Python-based network scanner featuring CIDR discovery, TCP probing, service detection, latency monitoring and data exports.</p>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tkinter-00A6ED?style=flat-square"/>
+<img src="https://img.shields.io/badge/Networking-111827?style=flat-square"/>
+
+<br/><br/>
+<a href="https://github.com/mannat-2107/PETV83L-Network-Scanner-">EXPLORE REPOSITORY ↗</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>03 / SKILLBRIDGE</h3>
+
+<p>A career intelligence and skill-development platform designed to identify skill gaps and guide learners towards professional readiness.</p>
+
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+<img src="https://img.shields.io/badge/Development-In_Progress-00A6ED?style=flat-square"/>
+
+<br/><br/>
+<code>IN DEVELOPMENT</code>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04 / SOCIETAL PLATFORM</h3>
+
+<p>A collaborative problem-solving platform concept connecting citizens, institutions and innovators to address real-world societal challenges.</p>
+
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/DevSecOps-111827?style=flat-square"/>
+<br/><br/>
+<code>IN PROGRESS</code>
+
+</td>
+</tr>
+</table>
+
+<p align="center"><code>MORE SYSTEMS. MORE IDEAS. MORE TO BUILD.</code></p>
 
 ## `04 / GITHUB ANALYTICS`
 
