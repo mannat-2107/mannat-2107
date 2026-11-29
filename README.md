@@ -1,16 +1,14 @@
-
-<!-- ================= HEADER ================= -->
-<div align="center">
-  <img src="assets/profile-bg.gif" width="100%" />
-  <h1>MANNAT</h1>
-  <p>Full Stack Developer | Software Developer</p>
-</div>
+ <!-- ================= ANIMATED HEADER ================= -->
 
 <div align="center">
 
+<img src="assets/profile-bg.gif" width="100%" />
 
+# MANNAT
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=BTech+CSE+Student;Full+Stack+Developer;Backend+Development+Enthusiast;Exploring+Cloud+%26+DevOps;Building+Practical+Software+Solutions" />
+### Full Stack Developer | Software Developer
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=BTech+CSE+Student;Full+Stack+Developer;Backend+Development+Enthusiast;Exploring+Cloud+%26+DevOps;Building+Practical+Software+Solutions" />
 
 </div>
 
@@ -31,26 +29,31 @@ I'm a Computer Science and Engineering student at **Lovely Professional Universi
 ## 🛠️ Tech Stack
 
 ### Programming Languages
+
 <p>
 <img src="https://skillicons.dev/icons?i=c,cpp,java,python,php,javascript" />
 </p>
 
 ### Frontend Development
+
 <p>
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react" />
 </p>
 
 ### Backend Development
+
 <p>
 <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express" />
 </p>
 
 ### Databases
+
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" />
 </p>
 
 ### Tools & Technologies
+
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,jenkins,aws,azure" />
 </p>
@@ -71,7 +74,7 @@ A web-based payment management application designed to simplify employee salary 
 
 **Tech Stack:** Laravel 12, PHP, MySQL, HTML, Tailwind CSS, JavaScript.
 
-🔗 [View Repository](https://github.com/mannat-2107/payment_manager)
+[View Repository →](https://github.com/mannat-2107/payment_manager)
 
 ---
 
@@ -89,7 +92,7 @@ A Python-based network scanning application that identifies active devices and g
 
 **Tech Stack:** Python, Tkinter, Socket Programming, Threading, NetworkX, Matplotlib.
 
-🔗 [View Repository](https://github.com/mannat-2107/PETV83L-Network-Scanner-)
+[View Repository →](https://github.com/mannat-2107/PETV83L-Network-Scanner-)
 
 ---
 
@@ -119,11 +122,11 @@ An ongoing Smart India Hackathon project focused on connecting citizens, educati
 - Encouraging collaborative problem-solving.
 - Exploring secure and scalable deployment practices.
 
-**Tech Stack:** Java, Spring Boot, DevSecOps and related web technologies.
+**Tech Stack:** Java, Spring Boot, DevSecOps.
 
-**Status:** In Progress — SIH Project.
+**Status:** In Progress — Smart India Hackathon.
 
-🔗 [View Repository](https://github.com/mannat-2107/societal-problem-solving-platform)
+[View Repository →](https://github.com/mannat-2107/societal-problem-solving-platform)
 
 ---
 
@@ -189,7 +192,7 @@ An ongoing Smart India Hackathon project focused on connecting citizens, educati
 
 <div align="center">
 
-### 💡 "Building, Learning, and Improving — One Project at a Time."
+### 💡 Building, Learning, and Improving — One Project at a Time.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:087E8B,100:0D1117&height=100&section=footer" width="100%" />
 
