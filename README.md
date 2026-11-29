@@ -151,7 +151,7 @@ An ongoing Smart India Hackathon project focused on connecting citizens, educati
 <div align="center">
 
 <img
-src="https://github-readme-activity-graph.vercel.app/graph?username=mannat-2107&bg_color=0d1117&color=00e5ff&line=00e5ff&point=ffffff&area=true&hide_border=true"
+src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mannat-2107&theme=github-dark&area=true&hide_border=true"
 width="100%"
 alt="GitHub Activity Graph"
 />
