@@ -1,55 +1,78 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0B1F33,100:00E5FF&height=230&section=header&text=MANNAT&fontSize=75&fontColor=EAFBFF&animation=fadeIn&fontAlignY=35&desc=SOFTWARE%20DEVELOPER%20%7C%20BACKEND%20%7C%20DEVOPS&descSize=15&descAlignY=55&descColor=9CA3AF" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:030712,40:0B1930,100:007F95&height=240&section=header&text=MANNAT&fontSize=80&fontColor=E0F7FA&animation=fadeIn&fontAlignY=36&desc=SOFTWARE%20DEVELOPER%20%7C%20ENGINEERING%20DIGITAL%20SOLUTIONS&descSize=14&descAlignY=57&descColor=67E8F9" />
 
-</div>
-
-<div align="center">
-
-
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=Software+Developer;Full+Stack+Developer;Backend+%26+DevOps+Enthusiast;Building.+Learning.+Engineering." />
-
-### ENGINEER // BUILD // ITERATE
-
-Software Developer | Full Stack | Backend | DevOps
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=21&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=Full+Stack+Development;Backend+Engineering;Exploring+Cloud+%26+DevOps;Building+Ideas+Into+Software;Always+Learning.+Always+Building." />
 
 <br/>
 
-[GitHub](https://github.com/mannat-2107) • [LinkedIn](YOUR_LINKEDIN_URL)
+<a href="https://github.com/mannat-2107">
+<img src="https://img.shields.io/badge/GitHub-mannat--2107-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=mannat-2107&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-## `01 / ABOUT`
+<h2 align="left">01 / DEVELOPER IDENTITY</h2>
 
-Computer Science undergraduate passionate about software development, backend engineering and building practical solutions.
+```text
+NAME       : MANNAT
+ROLE       : SOFTWARE DEVELOPER
+EDUCATION  : B.TECH COMPUTER SCIENCE
+INTERESTS  : FULL STACK | BACKEND | DEVOPS
+MINDSET    : BUILD • EXPERIMENT • IMPROVE
+```
 
-- Developing full-stack applications.
-- Exploring backend architecture and databases.
-- Learning cloud infrastructure and DevOps.
-- Turning ideas into functional software.
+I'm a Computer Science undergraduate interested in designing and developing practical software solutions.
 
-## `02 / TECH ARSENAL`
+I enjoy working on application development, backend logic, databases and exploring how software systems work behind the scenes.
 
-**Languages**
+- Building functional applications and exploring new technologies.
+- Interested in backend development and database management.
+- Exploring cloud infrastructure, automation and DevOps.
+- Continuously improving problem-solving and engineering skills.
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php" />
+<h2 align="left">02 / CURRENT OPERATIONS</h2>
 
-**Development**
+| Focus | Direction |
+|---|---|
+| Development | Full Stack & Backend Engineering |
+| Projects | SkillBridge & Societal Problem-Solving Platform |
+| Engineering | Databases, APIs & Software Architecture |
+| Exploration | Django, Cloud & DevOps |
+| Objective | Build practical, scalable applications |
 
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nodejs,laravel,django" />
+<h2 align="left">03 / TECHNOLOGY ARSENAL</h2>
 
-**Database & Tools**
+**PROGRAMMING LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,docker,jenkins" />
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php&theme=dark"/>
+</p>
 
+**WEB DEVELOPMENT**
 
-<h2 align="left">03 / SELECTED WORKS</h2>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nodejs,laravel,django&theme=dark"/>
+</p>
 
-<p><code>ENGINEERING PORTFOLIO</code> <code>BUILDING IN PUBLIC</code></p>
+**DATABASES & DEVELOPMENT TOOLS**
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode&theme=dark"/>
+</p>
+
+**EXPLORING**
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,jenkins,linux,aws&theme=dark"/>
+</p>
+
+<h2 align="left">04 / SELECTED ENGINEERING PROJECTS</h2>
 
 <table width="100%">
 <tr>
@@ -57,13 +80,15 @@ Computer Science undergraduate passionate about software development, backend en
 
 <h3>01 / PAYMENT MANAGER</h3>
 
-<p>Payroll management application with employee and admin dashboards, statutory deductions, bulk payments and automated PDF payslips.</p>
+<p>A payroll and payment management application featuring employee and administrator dashboards, statutory deductions, bulk payments and automated PDF payslips.</p>
 
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
+<p>
+<img src="https://img.shields.io/badge/Laravel_12-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
 <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+</p>
 
-<br/><br/>
 <a href="https://github.com/mannat-2107/payment_manager">EXPLORE REPOSITORY ↗</a>
 
 </td>
@@ -71,39 +96,47 @@ Computer Science undergraduate passionate about software development, backend en
 
 <h3>02 / NETWORK SCANNER</h3>
 
-<p>Python-based network scanner featuring CIDR discovery, TCP probing, service detection, latency monitoring and data exports.</p>
+<p>A Python-based network discovery application featuring CIDR scanning, TCP probing, service detection, latency monitoring, threading and CSV/JSON exports.</p>
 
+<p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/Tkinter-00A6ED?style=flat-square"/>
 <img src="https://img.shields.io/badge/Networking-111827?style=flat-square"/>
+</p>
 
-<br/><br/>
 <a href="https://github.com/mannat-2107/PETV83L-Network-Scanner-">EXPLORE REPOSITORY ↗</a>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
 <h3>03 / SKILLBRIDGE</h3>
 
-<p>A career intelligence and skill-development platform designed to identify skill gaps and guide learners towards professional readiness.</p>
+<p>A career intelligence and skill-development platform designed to help learners understand skill gaps, explore career pathways and work towards professional readiness.</p>
 
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
-<img src="https://img.shields.io/badge/Development-In_Progress-00A6ED?style=flat-square"/>
+<p>
+<img src="https://img.shields.io/badge/Career_Intelligence-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Development-In_Progress-2563EB?style=flat-square"/>
+</p>
 
-<br/><br/>
 <code>IN DEVELOPMENT</code>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>04 / SOCIETAL PLATFORM</h3>
+<h3>04 / SOCIETAL PROBLEM-SOLVING PLATFORM</h3>
 
-<p>A collaborative problem-solving platform concept connecting citizens, institutions and innovators to address real-world societal challenges.</p>
+<p>A collaborative platform concept connecting citizens, educational institutions and innovators to identify and address real-world societal challenges.</p>
 
+<p>
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/DevSecOps-111827?style=flat-square"/>
+<img src="https://img.shields.io/badge/DevSecOps-0891B2?style=flat-square"/>
+</p>
+
+<a href="https://github.com/mannat-2107/societal-problem-solving-platform">EXPLORE REPOSITORY ↗</a>
+
 <br/><br/>
 <code>IN PROGRESS</code>
 
@@ -111,34 +144,54 @@ Computer Science undergraduate passionate about software development, backend en
 </tr>
 </table>
 
-<p align="center"><code>MORE SYSTEMS. MORE IDEAS. MORE TO BUILD.</code></p>
-
-## `04 / GITHUB ANALYTICS`
+<h2 align="left">05 / GITHUB ANALYTICS</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mannat-2107&show_icons=true&hide_border=true&bg_color=00000000&title_color=00E5FF&icon_color=00E5FF&text_color=9CA3AF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mannat-2107&show_icons=true&hide_border=true&bg_color=030712&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannat-2107&layout=compact&hide_border=true&bg_color=00000000&title_color=00E5FF&text_color=9CA3AF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannat-2107&layout=compact&hide_border=true&bg_color=030712&title_color=00E5FF&text_color=C9D1D9" />
 
-<img width="65%" src="https://streak-stats.demolab.com?user=mannat-2107&hide_border=true&background=00000000&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF" />
+<br/><br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=mannat-2107&hide_border=true&background=030712&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" />
 
 </div>
 
-## `05 / CONTRIBUTION MATRIX`
+<h2 align="left">06 / CONTRIBUTION ACTIVITY</h2>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mannat-2107/mannat-2107/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mannat-2107&bg_color=030712&color=00E5FF&line=0891B2&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
 </div>
 
----
+<h2 align="left">07 / CONTRIBUTION MATRIX</h2>
 
 <div align="center">
+
+<img src="https://raw.githubusercontent.com/mannat-2107/mannat-2107/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
+
+</div>
+
+<h2 align="left">08 / ESTABLISH CONNECTION</h2>
+
+<div align="center">
+
+<a href="https://github.com/mannat-2107">
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-0D1117?style=for-the-badge&logo=github&logoColor=00E5FF"/>
+</a>
+
+<br/><br/>
+
+**Interested in building something meaningful?**
+
+Let's connect, collaborate and create.
+
+<br/>
 
 `SYSTEM STATUS: ALWAYS LEARNING`
 
-BUILD SOMETHING MEANINGFUL.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:007F95,50:0B1930,100:030712&height=100&section=footer"/>
 
 </div>
