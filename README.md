@@ -1,68 +1,66 @@
-# `MANNAT` — Software Developer
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=23&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=Building+things+that+matter.;Full+Stack+Development.;Backend+%26+System+Engineering.;Exploring+Cloud+%26+DevOps." />
+# MANNAT
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=Software+Developer;Full+Stack+Developer;Backend+%26+DevOps+Enthusiast;Building.+Learning.+Engineering." />
+
+### ENGINEER // BUILD // ITERATE
+
+Software Developer | Full Stack | Backend | DevOps
 
 <br/>
 
-**ENGINEER • BUILD • ITERATE**
-
-[GitHub](https://github.com/mannat-2107) · Software Development · Backend · DevOps
+[GitHub](https://github.com/mannat-2107) • [LinkedIn](YOUR_LINKEDIN_URL)
 
 </div>
 
 ---
 
-### `01 / ABOUT`
+## `01 / ABOUT`
 
-I'm a Computer Science undergraduate interested in building practical software solutions and understanding how systems work behind the scenes.
+Computer Science undergraduate passionate about software development, backend engineering and building practical solutions.
 
-- Developing full-stack and backend applications.
-- Exploring software architecture, databases and automation.
-- Learning cloud infrastructure and DevOps practices.
-- Interested in solving real-world problems through technology.
+- Developing full-stack applications.
+- Exploring backend architecture and databases.
+- Learning cloud infrastructure and DevOps.
+- Turning ideas into functional software.
 
-**Current mindset:** Learn continuously. Build consistently. Improve relentlessly.
+## `02 / TECH ARSENAL`
 
-### `02 / TECHNOLOGY ARSENAL`
+**Languages**
 
-| Domain | Technologies |
-|---|---|
-| Languages | C, C++, Java, Python, JavaScript, PHP |
-| Frontend | HTML5, CSS3, Bootstrap, React |
-| Backend | Laravel, Node.js |
-| Databases | MySQL, MongoDB |
-| Tools | Git, GitHub, VS Code |
-| Exploring | Django, Docker, Jenkins, Cloud & DevOps |
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php" />
 
-### `03 / SELECTED PROJECTS`
+**Development**
 
-**01 — Payment Manager**
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,nodejs,laravel,django" />
 
-Payroll and payment management application with employee/admin dashboards, PF, ESI, TDS calculations, bulk payments and PDF payslips.
+**Database & Tools**
 
-`Laravel` `PHP` `MySQL` `JavaScript`
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,docker,jenkins" />
 
-[VIEW SOURCE CODE →](https://github.com/mannat-2107/payment_manager)
+## `03 / FEATURED PROJECTS`
 
-**02 — Network Scanner**
+### 01 — Payment Manager
 
-A Python-based network scanning tool featuring CIDR scanning, TCP probing, service detection, latency monitoring, filtering and CSV/JSON exports.
+Payroll management system with employee/admin dashboards, PF, ESI, TDS, bulk payments and PDF payslips.
 
-`Python` `Tkinter` `Networking` `Multithreading`
+[EXPLORE PROJECT →](https://github.com/mannat-2107/payment_manager)
 
-[VIEW SOURCE CODE →](https://github.com/mannat-2107/PETV83L-Network-Scanner-)
+### 02 — Network Scanner
 
-**03 — Societal Problem-Solving Platform**
+Python-based network scanner with TCP probing, service detection, latency monitoring and CSV/JSON exports.
 
-A collaborative platform concept focused on connecting citizens, institutions and innovators to solve societal challenges.
+[EXPLORE PROJECT →](https://github.com/mannat-2107/PETV83L-Network-Scanner-)
 
-`Spring Boot` `DevSecOps` `GitHub`
+### 03 — Societal Problem-Solving Platform
 
-[VIEW SOURCE CODE →](https://github.com/mannat-2107/societal-problem-solving-platform)
+A collaborative platform concept for addressing societal challenges through technology.
 
-### `04 / GITHUB ANALYTICS`
+[EXPLORE PROJECT →](https://github.com/mannat-2107/societal-problem-solving-platform)
+
+## `04 / GITHUB ANALYTICS`
 
 <div align="center">
 
@@ -70,29 +68,15 @@ A collaborative platform concept focused on connecting citizens, institutions an
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mannat-2107&layout=compact&hide_border=true&bg_color=00000000&title_color=00E5FF&text_color=9CA3AF" />
 
-<img width="65%" src="https://streak-stats.demolab.com?user=mannat-2107&hide_border=true&background=00000000&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" />
+<img width="65%" src="https://streak-stats.demolab.com?user=mannat-2107&hide_border=true&background=00000000&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF" />
 
 </div>
 
-### `05 / CONTRIBUTION MATRIX`
+## `05 / CONTRIBUTION MATRIX`
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mannat-2107/mannat-2107/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
-
-</div>
-
-### `06 / CONNECT`
-
-<div align="center">
-
-**Have an interesting idea? Let's build something meaningful.**
-
-[GitHub](https://github.com/mannat-2107)
-
-<br/>
-
-`SYSTEM STATUS: ALWAYS LEARNING`
+<img src="https://raw.githubusercontent.com/mannat-2107/mannat-2107/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
 
 </div>
 
@@ -100,6 +84,8 @@ A collaborative platform concept focused on connecting citizens, institutions an
 
 <div align="center">
 
-<sub>Designed with intention. Built with curiosity. Powered by consistency.</sub>
+`SYSTEM STATUS: ALWAYS LEARNING`
+
+BUILD SOMETHING MEANINGFUL.
 
 </div>
